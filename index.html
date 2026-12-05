@@ -35,22 +35,35 @@
     <!-- ================= NAVIGATION ================= -->
 
     <header>
-        <nav>
+        <div class="container">
+            <nav aria-label="Primary Navigation">
 
-            <a href="#home" class="logo">
-                Nikhil<span style="color:#C17C5A;">.</span>
-            </a>
+                <ul id="primary-nav" class="nav-links">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
 
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+                <div class="nav-controls">
+                    <button
+                        type="button"
+                        class="nav-toggle"
+                        aria-label="Toggle navigation menu"
+                        aria-expanded="false"
+                        aria-controls="primary-nav"
+                    >
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
 
-        </nav>
+            </nav>
+        </div>
+        <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
     </header>
 
 
@@ -59,327 +72,274 @@
     <main>
 
         <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
 
-            <div class="hero-content">
+                    <div class="hero-text">
 
-                <div class="hero-text">
+                        <p class="hero-greeting">Hello, I'm</p>
 
-                    <p>Hello, I'm</p>
+                        <h1>Nikhil Raut</h1>
 
-                    <h1>
-                        Nikhil <span>Raut</span>
-                    </h1>
+                        <h3 id="hero-role" class="hero-role">Information Technology Engineering Student</h3>
 
-                    <h3>Information Technology Engineering Student</h3>
+                        <p class="hero-summary">
+                            Passionate about technology, programming and web development.
+                            I enjoy creating practical projects, exploring new technologies
+                            and continuously improving my skills.
+                        </p>
 
-                    <p>
-                        Passionate about technology, programming and web development.
-                        I enjoy creating practical projects, exploring new technologies
-                        and continuously improving my skills.
-                    </p>
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn btn-secondary">
+                                Explore My Projects
+                            </a>
 
-                    <a href="#projects" class="btn">
-                        Explore My Projects
-                    </a>
+                            <a href="#contact" class="btn btn-secondary">
+                                Contact Me
+                            </a>
+                        </div>
 
-                    <a href="#contact" class="btn" style="margin-left:10px;">
-                        Contact Me
-                    </a>
+                    </div>
+
+                    <div class="hero-image">
+
+                        <img
+                            src="photo.jpeg"
+                            alt="Nikhil Raut Profile Photo"
+                            class="profile-img"
+                        >
+
+                    </div>
 
                 </div>
-
-                <div class="hero-image">
-
-                    <img
-                        src="photo.jpeg"
-                        alt="Nikhil Raut Profile Photo"
-                        class="profile-img"
-                    >
-
-                </div>
-
             </div>
-
         </section>
 
 
         <!-- ================= ABOUT SECTION ================= -->
 
         <section id="about">
+            <div class="container">
+                <h2>About Me</h2>
 
-            <h2>About Me</h2>
-
-            <p>
-                I am Nikhil Raut, an Information Technology Engineering student
-                interested in software development, web technologies and problem
-                solving. I enjoy learning programming languages and developing
-                projects that solve real-world problems.
-
-                <br><br>
-
-                My goal is to become a skilled IT professional and build innovative
-                technology solutions. I believe in continuous learning, creativity
-                and improving through practical experience.
-            </p>
-
+                <div class="about-content">
+                    <p>
+                        I am Nikhil Raut, an Information Technology Engineering student
+                        interested in software development, web technologies and problem
+                        solving. I enjoy learning programming languages and developing
+                        projects that solve real-world problems.
+                    </p>
+                    <p>
+                        My goal is to become a skilled IT professional and build innovative
+                        technology solutions. I believe in continuous learning, creativity
+                        and improving through practical experience.
+                    </p>
+                </div>
+            </div>
         </section>
 
 
         <!-- ================= EDUCATION SECTION ================= -->
 
         <section id="education">
+            <div class="container">
+                <h2>My Education</h2>
 
-            <h2>My Education</h2>
+                <div class="education-grid">
 
-            <div class="education-card">
+                    <div class="education-card reveal">
+                        <h3>Bachelor of Technology - Information Technology</h3>
+                        <p class="education-institution">ZEAL College of Engineering and Research</p>
+                        <p class="education-meta">Academic Year: 2025 - 2029</p>
+                    </div>
 
-                <h3>Bachelor of Technology - Information Technology</h3>
+                    <div class="education-card reveal">
+                        <h3>Higher Secondary Certificate (HSC)</h3>
+                        <p class="education-meta">Percentage: 76.83%</p>
+                    </div>
 
-                <p>ZEAL College of Engineering and Research</p>
+                    <div class="education-card reveal">
+                        <h3>Secondary School Certificate (SSC)</h3>
+                        <p class="education-meta">Percentage: 90.60%</p>
+                    </div>
 
-                <p>Academic Year: 2025 - 2029</p>
-
+                </div>
             </div>
-
-            <div class="education-card">
-
-                <h3>Higher Secondary Certificate (HSC)</h3>
-
-                <p>Percentage: 76.83%</p>
-
-            </div>
-
-            <div class="education-card">
-
-                <h3>Secondary School Certificate (SSC)</h3>
-
-                <p>Percentage: 90.60%</p>
-
-            </div>
-
         </section>
 
 
         <!-- ================= SKILLS SECTION ================= -->
 
         <section id="skills">
+            <div class="container">
+                <h2>My Skills</h2>
 
-            <h2>My Skills</h2>
+                <div class="skills-container">
 
-            <div class="skills-container">
+                    <div class="skill-card reveal" tabindex="0">
+                        <img src="html-5.png" alt="HTML" class="skill-icon">
+                        <h3>HTML</h3>
+                        <span class="skill-badge">Semantic Structure &amp; UI</span>
+                    </div>
 
-                <div class="skill-card">
-                    <h3>HTML</h3>
+                    <div class="skill-card reveal" tabindex="0">
+                        <img src="css-3.png" alt="CSS" class="skill-icon">
+                        <h3>CSS</h3>
+                        <span class="skill-badge">Responsive Layouts &amp; Grid</span>
+                    </div>
+
+                    <div class="skill-card reveal" tabindex="0">
+                        <img src="java.png" alt="Java" class="skill-icon">
+                        <h3>Java</h3>
+                        <span class="skill-badge">OOP &amp; Data Structures</span>
+                    </div>
+
+                    <div class="skill-card reveal" tabindex="0">
+                        <img src="c.png" alt="C Programming" class="skill-icon">
+                        <h3>C Programming</h3>
+                        <span class="skill-badge">Core Logic &amp; Fundamentals</span>
+                    </div>
+
+                    <div class="skill-card reveal" tabindex="0">
+                        <img src="c++.png" alt="C++" class="skill-icon">
+                        <h3>C++</h3>
+                        <span class="skill-badge">Algorithms &amp; Problem Solving</span>
+                    </div>
+
+                    <div class="skill-card reveal" tabindex="0">
+                        <img src="github.webp" alt="Git and GitHub" class="skill-icon">
+                        <h3>Git &amp; GitHub</h3>
+                        <span class="skill-badge">Version Control &amp; Collaboration</span>
+                    </div>
+
                 </div>
-
-                <div class="skill-card">
-                    <h3>CSS</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Java</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>C Programming</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>C++</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>PHP</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>MySQL</h3>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Git & GitHub</h3>
-                </div>
-
             </div>
-
         </section>
 
 
         <!-- ================= PROJECTS SECTION ================= -->
 
         <section id="projects">
+            <div class="container">
+                <h2>My Projects</h2>
 
-            <h2>My Projects</h2>
+                <div class="projects-container">
 
-            <div class="projects-container">
+                    <!-- PROJECT 1 -->
+                    <article class="project-card reveal">
+                        <div class="project-body">
+                            <h3>ScanLink — Automated Phishing &amp; Malicious URL Risk Screener</h3>
+                            <p>
+                                A Zero-SSRF URL threat screener that analyzes 13 lexical and structural
+                                indicators in memory with zero outbound network requests, assigning a
+                                0–100 risk score with rule-level evidence, SQLite scan history, CSV
+                                export, and a companion Chrome extension.
+                            </p>
+                        </div>
+                        <div class="project-footer">
+                            <p class="project-tech"><strong>Technologies:</strong> Python, Flask, SQLite3, HTML5, CSS3, JavaScript, Chrome Extension (Manifest V3)</p>
+                            <a href="https://github.com/nikhilrautt1/Scan-Link"
+                               class="project-link"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                View Project →
+                            </a>
+                        </div>
+                    </article>
 
-
-                <!-- PROJECT 1 -->
-
-                <div class="project-card">
-
-                    <h3>Personal Portfolio Website</h3>
-
-                    <p>
-                        A responsive personal portfolio website showcasing
-                        my education, technical skills, projects and achievements.
-                    </p>
-
-                    <a href="https://nikhilrautt1.github.io/portfolio/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        View Live Website →
-                    </a>
-
-                </div>
-
-
-                <!-- PROJECT 2 -->
-
-                <div class="project-card">
-
-                    <h3>Campus Recruitment System</h3>
-
-                    <p>
-                        A web-based platform designed to simplify campus
-                        placement activities, student applications and
-                        recruitment management.
-                    </p>
-
-                    <p><strong>Technologies:</strong> PHP, MySQL, HTML, CSS</p>
-
-                </div>
-
-
-                <!-- PROJECT 3 -->
-
-                <div class="project-card">
-
-                    <h3>Automated Malicious & Phishing URL Detection</h3>
-
-                    <p>
-                        A web application that analyzes URLs and identifies
-                        potentially harmful websites by classifying them as
-                        Safe, Suspicious or Malicious.
-                    </p>
-
-                    <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+                    <!-- PROJECT 2 -->
+                    <article class="project-card reveal">
+                        <div class="project-body">
+                            <h3>Campus Recruitment System</h3>
+                            <p>
+                                A web-based platform designed to simplify campus
+                                placement activities, student applications and
+                                recruitment management.
+                            </p>
+                        </div>
+                        <div class="project-footer">
+                            <p class="project-tech"><strong>Technologies:</strong> PHP, MySQL, JavaScript, HTML, CSS</p>
+                            <a href="https://github.com/Pravin290907/intership-project"
+                               class="project-link"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                View Project →
+                            </a>
+                        </div>
+                    </article>
 
                 </div>
-
-
-                <!-- PROJECT 4 -->
-
-                <div class="project-card">
-
-                    <h3>Cricket Match Ticket Booking</h3>
-
-                    <p>
-                        A cricket match ticket booking website created to
-                        provide users with an easy way to explore matches
-                        and book tickets.
-                    </p>
-
-                    <a href="https://codes-with-nsr.github.io/CWC-2023-TICKET-BOOKING-/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        View Project →
-                    </a>
-
-                </div>
-
-
-                <!-- PROJECT 5 -->
-
-                <div class="project-card">
-
-                    <h3>Sudoku Solver</h3>
-
-                    <p>
-                        A C++ project that solves Sudoku puzzles using
-                        backtracking and logical constraint checking.
-                    </p>
-
-                    <p><strong>Technology:</strong> C++</p>
-
-                </div>
-
-
-                <!-- PROJECT 6 -->
-
-                <div class="project-card">
-
-                    <h3>Simple Calculator</h3>
-
-                    <p>
-                        A basic calculator application designed to perform
-                        arithmetic operations using programming fundamentals.
-                    </p>
-
-                    <p><strong>Technology:</strong> C</p>
-
-                </div>
-
             </div>
-
         </section>
 
 
         <!-- ================= RESUME SECTION ================= -->
 
         <section id="resume">
+            <div class="container">
+                <h2>My Resume</h2>
 
-            <h2>My Resume</h2>
+                <div class="resume-content">
+                    <p>
+                        Interested in knowing more about my education,
+                        skills and experience?
+                    </p>
 
-            <p>
-                Interested in knowing more about my education,
-                skills and experience?
-            </p>
-
-            <a href="resume.html" class="btn" target="_blank">
-                View My Resume
-            </a>
-
+                    <button type="button" id="open-resume-btn" class="btn">
+                        View My Resume
+                    </button>
+                </div>
+            </div>
         </section>
 
 
         <!-- ================= CONTACT SECTION ================= -->
 
         <section id="contact">
+            <div class="container">
+                <h2>Get In Touch</h2>
 
-            <h2>Get In Touch</h2>
+                <div class="contact-container">
 
-            <div class="contact-container">
+                    <p class="contact-intro">
+                        I am always interested in learning, collaborating
+                        and exploring new opportunities.
+                    </p>
 
-                <p>
-                    I am always interested in learning, collaborating
-                    and exploring new opportunities.
-                </p>
+                    <div class="contact-links">
+                        <a href="mailto:nikhilraut9848@gmail.com"
+                           class="contact-link">
+                            <img src="gmail.jpg" alt="" class="contact-icon" aria-hidden="true">
+                            <span>Email</span>
+                        </a>
 
-                <br>
+                        <a href="https://github.com/nikhilrautt1"
+                           class="contact-link"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <img src="github.webp" alt="" class="contact-icon" aria-hidden="true">
+                            <span>GitHub</span>
+                        </a>
 
-                <p>
-                    <strong>GitHub:</strong>
-                    <a href="https://github.com/nikhilrautt1"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        github.com/nikhilrautt1
-                    </a>
-                </p>
+                        <a href="https://www.linkedin.com/"
+                           class="contact-link"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <img src="linkedin.png" alt="" class="contact-icon" aria-hidden="true">
+                            <span>LinkedIn</span>
+                        </a>
 
-                <br>
+                        <a href="https://leetcode.com/u/nikhil_raut_11/"
+                           class="contact-link"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <img src="leetcode.png" alt="" class="contact-icon" aria-hidden="true">
+                            <span>LeetCode</span>
+                        </a>
+                    </div>
 
-                <p>
-                    <strong>LinkedIn:</strong>
-                    <a href="https://www.linkedin.com/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Connect with me
-                    </a>
-                </p>
-
+                </div>
             </div>
-
         </section>
 
     </main>
@@ -388,17 +348,47 @@
     <!-- ================= FOOTER ================= -->
 
     <footer>
-
-        <p>
-            © 2026 Nikhil Raut. All Rights Reserved.
-        </p>
-
-        <p>
-            Designed with care 🤎
-        </p>
-
+        <div class="container">
+            <p>© 2026 Nikhil Raut. All Rights Reserved.</p>
+            <p>Designed with care 🤎</p>
+        </div>
     </footer>
 
+
+    <!-- ================= RESUME PREVIEW MODAL ================= -->
+
+    <div id="resume-modal" class="modal-overlay resume-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+        <div class="modal-box resume-modal-box">
+            <div class="resume-modal-header">
+                <h3 id="resume-modal-title">Nikhil Raut — Resume</h3>
+                <div class="resume-modal-actions">
+                    <a href="Nikhil_Resume_Final.pdf" download="Nikhil_Resume_Final.pdf" class="btn btn-secondary modal-download-btn">
+                        Download PDF
+                    </a>
+                    <button type="button" id="resume-modal-close" class="modal-close resume-modal-close" aria-label="Close resume modal">
+                        &times;
+                    </button>
+                </div>
+            </div>
+
+            <div class="resume-modal-body">
+                <iframe
+                    src="Nikhil_Resume_Final.pdf#toolbar=0"
+                    title="Nikhil Raut Resume PDF"
+                    class="resume-iframe"
+                    width="100%"
+                    height="560"
+                ></iframe>
+                <div class="resume-fallback">
+                    <a href="Nikhil_Resume_Final.pdf" target="_blank" rel="noopener noreferrer" class="resume-fallback-link">
+                        Open PDF in New Tab →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
 
 </body>
 </html>
