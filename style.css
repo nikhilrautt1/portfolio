@@ -282,8 +282,9 @@ nav {
     width: 300px;
     height: 300px;
     object-fit: cover;
+    object-position: center 20%;
     border-radius: 50%;
-    border: 7px solid var(--card-bg);
+    border: 2px solid rgba(245, 239, 230, 0.25);
     box-shadow: var(--shadow);
     transition: border-color 0.3s ease;
 }
